@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <title>Washer stamping jig</title>
+  <meta name="description" content="OpenSCAD washer stamping jig — base and plugs for DIY hardware. MIT." />
+  <link rel="canonical" href="https://ihelpmaybe.github.io/washer-stamping-jig/" />
+  <meta property="og:title" content="Washer stamping jig" />
+  <meta property="og:description" content="OpenSCAD DIY washer stamping jig. Base + plugs. MIT." />
+  <meta property="og:url" content="https://ihelpmaybe.github.io/washer-stamping-jig/" />
+  <meta property="og:image" content="https://ihelpmaybe.github.io/washer-stamping-jig/image.png" />
+  <style>
+    html, body { background: #000; color: #e8e4dc; margin: 0; }
+    body {
+      font-family: ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .wrap {
+      flex: 1;
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 2rem;
+    }
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8a8a8a;
+    }
+    .eyebrow a { color: #bdbdbd; text-decoration: none; }
+    .eyebrow a:hover { color: #fff; }
+    h1 {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.6rem, 4vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .lede {
+      margin: 0 0 1.25rem;
+      color: #b8b4ac;
+      line-height: 1.45;
+    }
+    .shot {
+      display: block;
+      width: 100%;
+      max-width: 28rem;
+      height: auto;
+      border: 1px solid #222;
+      border-radius: 8px;
+      margin: 0 0 1.35rem;
+      background: #0a0a0a;
+    }
+    .acts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      font-weight: 650;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid #333;
+      color: #e8e4dc;
+      background: #121212;
+    }
+    .btn-primary {
+      background: #c9a227;
+      border-color: #c9a227;
+      color: #111;
+    }
+    .btn:hover { filter: brightness(1.08); }
+    .note {
+      margin: 0;
+      font-size: 0.85rem;
+      color: #7a7a7a;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow"><a href="https://ihelpmaybe.github.io/">ihelpmaybe</a> · kit</p>
+    <h1>Washer stamping jig</h1>
+    <p class="lede">
+      OpenSCAD DIY helper — indexing base plus single and double plugs.
+      Tune washer size in the model, render, export STL.
+    </p>
+    <img class="shot" src="./image.png" width="640" height="480" alt="Washer stamping jig reference" />
+    <div class="acts">
+      <a class="btn btn-primary" href="./base%20jig.scad">Download OpenSCAD</a>
+      <a class="btn" href="https://github.com/ihelpmaybe/washer-stamping-jig">GitHub</a>
+      <a class="btn" href="https://openscad.org/">OpenSCAD</a>
+    </div>
+    <p class="note">
+      Defaults in-file: 32&nbsp;mm washer · 8&nbsp;mm hole · 2&nbsp;mm thick · 20 notches.
+      MIT license. Not a wallet or tip product.
+    </p>
+  </div>
+  <div id="ihmb-footer"></div>
+  <script src="https://ihelpmaybe.github.io/footer.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+*.stl
+*.amf
+*.3mf
+*.gcode
+.DS_Store
+Thumbs.db
