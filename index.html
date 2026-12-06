@@ -6,10 +6,10 @@
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#000000" />
   <title>Washer stamping jig</title>
-  <meta name="description" content="OpenSCAD washer stamping jig — base and plugs for DIY hardware. MIT." />
+  <meta name="description" content="OpenSCAD washer stamping jig — remix of muchtall’s Blockmit jig customizer on Printables. MIT." />
   <link rel="canonical" href="https://ihelpmaybe.github.io/washer-stamping-jig/" />
   <meta property="og:title" content="Washer stamping jig" />
-  <meta property="og:description" content="OpenSCAD DIY washer stamping jig. Base + plugs. MIT." />
+  <meta property="og:description" content="DIY OpenSCAD washer stamping jig — remix of Printables #719092 by muchtall." />
   <meta property="og:url" content="https://ihelpmaybe.github.io/washer-stamping-jig/" />
   <meta property="og:image" content="https://ihelpmaybe.github.io/washer-stamping-jig/image.png" />
   <style>
@@ -60,7 +60,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.55rem;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.1rem;
     }
     .btn {
       display: inline-block;
@@ -79,31 +79,67 @@
       color: #111;
     }
     .btn:hover { filter: brightness(1.08); }
+    .steps {
+      margin: 0 0 1.25rem;
+      padding-left: 1.2rem;
+      color: #b8b4ac;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .steps li { margin: 0.2rem 0; }
     .note {
       margin: 0;
       font-size: 0.85rem;
       color: #7a7a7a;
       line-height: 1.45;
     }
+    .note a { color: #bdbdbd; }
+    .note a:hover { color: #fff; }
+    .remix {
+      margin: 0 0 1.15rem;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid #222;
+      border-radius: 8px;
+      background: #0a0a0a;
+      font-size: 0.85rem;
+      color: #b8b4ac;
+      line-height: 1.45;
+    }
+    .remix a { color: #e8e4dc; }
+    .remix a:hover { color: #fff; }
   </style>
 </head>
-<body>
+<body data-ihmb-site="kit-washer">
   <div class="wrap">
-    <p class="eyebrow"><a href="https://ihelpmaybe.github.io/">ihelpmaybe</a> · kit</p>
+    <p class="eyebrow"><a href="https://ihelpmaybe.github.io/">ihelpmaybe</a> · kit · remix</p>
     <h1>Washer stamping jig</h1>
     <p class="lede">
-      OpenSCAD DIY helper — indexing base plus single and double plugs.
-      Tune washer size in the model, render, export STL.
+      DIY indexing base plus single and double plugs.
+      Download the model, open it in OpenSCAD, tune washer size, render, export STL.
     </p>
-    <img class="shot" src="./image.png" width="640" height="480" alt="Washer stamping jig reference" />
+    <p class="remix">
+      Remix of
+      <a href="https://www.printables.com/model/719092-blockmit-cold-wallet-washer-stamping-jig-customize"
+         target="_blank" rel="noopener noreferrer">Blockmit Cold Wallet Washer Stamping Jig Customizer</a>
+      by <strong>muchtall</strong> on Printables (OpenSCAD customizer for washer size).
+      Upstream credits the Blockmit jig line.
+    </p>
+    <img class="shot" src="./image.png" width="640" height="480" alt="Washer stamping jig reference photo" />
     <div class="acts">
-      <a class="btn btn-primary" href="./base%20jig.scad">Download OpenSCAD</a>
+      <a class="btn btn-primary" href="./base-jig.scad" download="base-jig.scad">Download jig (.scad)</a>
+      <a class="btn" href="https://openscad.org/">Get OpenSCAD</a>
+      <a class="btn" href="https://www.printables.com/model/719092-blockmit-cold-wallet-washer-stamping-jig-customize"
+         target="_blank" rel="noopener noreferrer">Printables source</a>
       <a class="btn" href="https://github.com/ihelpmaybe/washer-stamping-jig">GitHub</a>
-      <a class="btn" href="https://openscad.org/">OpenSCAD</a>
     </div>
+    <ol class="steps">
+      <li>Download the jig file (not the OpenSCAD app).</li>
+      <li>Install OpenSCAD if you need it, then open <code>base-jig.scad</code>.</li>
+      <li>Set washer size / generate flags at the top → Render (F6) → export STL.</li>
+    </ol>
     <p class="note">
       Defaults in-file: 32&nbsp;mm washer · 8&nbsp;mm hole · 2&nbsp;mm thick · 20 notches.
-      MIT license. Not a wallet or tip product.
+      MIT license on this repo’s packaging. Not a wallet, tip, or financial product — hardware helper only.
     </p>
   </div>
   <div id="ihmb-footer"></div>
