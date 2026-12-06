@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "washer-stamping-jig",
+  "name": "Washer stamping jig",
+  "visit_slug": "kit-washer",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/washer-stamping-jig",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/washer-stamping-jig/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": [],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Static GitHub Pages kit face + OpenSCAD model. Remix of Printables #719092 (muchtall). Not a wallet or money product."
+}
